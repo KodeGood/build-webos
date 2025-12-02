@@ -53,7 +53,7 @@
 Distribution = "webos"
 
 # Supported MACHINE-s
-Machines = ['qemux86', 'qemux86-64', 'qemuarm', 'raspberrypi3', 'raspberrypi3-64', 'raspberrypi4', 'raspberrypi4-64']
+Machines = ['qemux86', 'qemux86-64', 'qemuarm', 'raspberrypi3', 'raspberrypi3-64', 'raspberrypi4', 'raspberrypi4-64', 'imx8mp-lpddr4-evk']
 
 # github.com/openembedded repositories are read-only mirrors of the authoritative
 # repositories on git.openembedded.org
@@ -78,8 +78,14 @@ webos_layers = [
 
 ('meta-webos',                40, 'https://github.com/webosose/meta-webosose.git',          'branch=master,commit=d7ed46c33c5', ''),
 
+('meta-arm-toolchain',        41, 'https://git.yoctoproject.org/git/meta-arm',              'branch=scarthgap,commit=a81c19915b5', 'meta-arm'),
+('meta-arm',                  42, 'https://git.yoctoproject.org/git/meta-arm',              '', 'meta-arm'),
+('meta-arm-bsp',              43, 'https://git.yoctoproject.org/git/meta-arm',              '', 'meta-arm'),
+('meta-freescale',            45, 'https://github.com/Freescale/meta-freescale.git',        'branch=scarthgap,commit=7d83a350d8b', 'meta-freescale'),
+('meta-imx-bsp',              50, 'https://github.com/nxp-imx/meta-imx.git',                'branch=scarthgap-6.6.52-2.2.1,commit=e83d4402ac', 'meta-imx-bsp'),
 ('meta-raspberrypi',          50, 'https://github.com/agherzan/meta-raspberrypi.git',       'branch=scarthgap,commit=6df7e028a2', ''),
 ('meta-webos-raspberrypi',    51, 'https://github.com/webosose/meta-webosose.git',          '', ''),
+('meta-webos-imx',            51, 'git@github.com:KodeGood/meta-webos-imx.git',             'branch=main', ''),
 ('meta-webos-virtualization', 53, 'https://github.com/webosose/meta-webosose.git',          '', ''),
 
 ('meta-security',             76, 'https://git.yoctoproject.org/git/meta-security',         'branch=scarthgap,commit=bc865c5276c', ''),
